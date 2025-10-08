@@ -1,0 +1,5 @@
+{
+  "name": "cPanel to M365 Mailbox Exporter",
+  "description": "A tool to convert a cPanel mailbox export CSV into a format ready for import into Microsoft 365, or to generate PowerShell scripts for mailbox creation.",
+  "requestFramePermissions": []
+}
